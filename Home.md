@@ -1,2 +1,2 @@
 Welcome to the ExternalOverrideModelLibrary wiki!
-[中文](Wiki-zh) | [English](Wiki-en)
+[中文](home-zh) | [English](home-en)
