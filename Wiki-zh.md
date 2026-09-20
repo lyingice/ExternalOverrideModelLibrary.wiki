@@ -1,4 +1,4 @@
-*中文*  ·  [中文](Home-zh) | [English](Home-en)
+*中文*  ·  [中文](Wiki-zh) | [English](Wiki-en)
 
 ---
 
